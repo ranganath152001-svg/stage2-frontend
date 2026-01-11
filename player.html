@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MP3 Player</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="player.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="left">
+        <img src="./images/logo.jpg" alt="MP3 Player Logo">
+        <h2>MP3 Player</h2>
+    </div>
+    <nav class="right">
+        <a href="#" id="homeBtn">HOME</a>
+        <a href="#footer" id="aboutBtn">ABOUT US</    </nav>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="main" id="home">
+    <section class="hero">
+        <h1>🎵 Welcome to MP3 Player</h1>
+        <p>Listen to your favorite songs anytime, anywhere</p>
+    </section>
+
+    <h2 class="title" id="pageTitle">Categories</h2>
+    <div class="category-list"></div>
+
+    <button id="backBtn" class="back-btn" style="display:none;">⬅ Back to Categories</button>
+
+    <div class="music-list"></div>
+</main>
+
+<!-- PLAYER -->
+<div class="player" id="player">
+    <div class="player-content">
+        <span class="close" onclick="closePlayer()">✖</span>
+        <img class="main-thumbnail-img" alt="Album Cover">
+        <h2 class="song-name"></h2>
+        <p class="song-artist"></p>
+
+        <audio class="audio" controls></audio>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="prevBtn">⏮ Previous</button>
+            <button id="nextBtn">⏭ Next</button>
+        </div>
+
+        <!-- Up Next Queue -->
+        <h3 class="queue-title">Up Next</h3>
+        <ul class="queue-list"></ul>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer">
+    <div class="footer-box">
+        <div>
+            <h3>Contact</h3>
+            <p>📧 <a href="mailto:support@mp3player.com">support@mp3player.com</a></p>
+            <p>📞 <a href="tel:+919876543210">+91 98765 43210</a></p>
+        </div>
+        <div>
+            <h3>Address</h3>
+            <p>📍 <a href="https://www.google.com/maps/place/Chennai,+India" target="_blank">Chennai, Tamil Nadu, India</a></p>
+        </div>
+        <div>
+            <h3>Follow</h3>
+            <p>📸 <a href="https://instagram.com/mp3player" target="_blank">@mp3player</a></p>
+        </div>
+    </div>
+    <p class="copyright">© 2025 MP3 Player</p>
+</footer>
+
+<script src="player.js"></script>
+</body>
+</html>
+
